@@ -1,16 +1,16 @@
-## Hi there 👋
+Olá, eu sou o Thiago 👋
 
-<!--
-**Thiagohenri2015/Thiagohenri2015** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor júnior, formado em Engenharia da Computação (2026) e técnico (2019).
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tecnologias
+Linguagens: C#, JavaScript, Python, Java, C++
+Back-end e web: Node.js, Express, HTML, CSS
+Banco de dados: MySQL, SQL Server
+Embarcados: ESP32, ESP-IDF, PlatformIO
+Projetos em destaque
+Smart Stock (TCC): sistema web e empilhadeira com ESP32
+Reconhecimento de placas para controle de acesso (projeto em dupla)
+Avança com o Resto: jogo educativo em Java
+Contato
+LinkedIn: adicione o link
+E-mail: adicione o e-mail
