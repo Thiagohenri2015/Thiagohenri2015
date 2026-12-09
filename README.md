@@ -10,6 +10,10 @@ Desenvolvedor júnior, formado em Engenharia da Computação (2026) e técnico (
 - **Banco de dados:** MySQL, SQL Server, SQLite
 - **Embarcados:** ESP32, ESP-IDF, PlatformIO
 
+## Currículo
+
+📄 [Ver meu currículo (PDF)](curriculo-thiago-henrique.pdf)
+
 ## Contato
 LinkedIn: www.linkedin.com/in/thiago-henrique-couto-pereira
 E-mail: thiagohenri2015@hotmail.com
